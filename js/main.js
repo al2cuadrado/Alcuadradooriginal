@@ -15,15 +15,32 @@
         if (e.metaKey || e.ctrlKey || a.target === '_blank') return;
         e.preventDefault();
         document.body.classList.add('page-out');
-        setTimeout(() => { location.href = href; }, 320);
+        setTimeout(() => { location.href = href; }, 600);
       });
     });
   }
+  // al volver con "atrás" el navegador restaura la página con el telón cerrado
+  window.addEventListener('pageshow', (e) => {
+    if (e.persisted) document.body.classList.remove('page-out');
+  });
 
   /* ── Header sticky con estado de scroll ── */
   const header = document.querySelector('.site-header');
+  const progress = document.createElement('div');
+  progress.className = 'scroll-progress';
+  header.appendChild(progress);
+  let lastY = window.scrollY;
   const onScrollHeader = () => {
-    header.classList.toggle('scrolled', window.scrollY > 30);
+    const y = window.scrollY;
+    header.classList.toggle('scrolled', y > 30);
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.setProperty('--p', max > 0 ? Math.min(y / max, 1) : 0);
+    // se esconde al bajar y vuelve al subir
+    if (!reduceMotion && Math.abs(y - lastY) > 6) {
+      const hide = y > lastY && y > 400 && !header.classList.contains('nav-open');
+      header.classList.toggle('hide', hide);
+      lastY = y;
+    }
   };
   onScrollHeader();
   window.addEventListener('scroll', onScrollHeader, { passive: true });
@@ -41,25 +58,74 @@
     });
   }
 
-  /* ── Split de titulares en líneas animadas ── */
-  document.querySelectorAll('[data-split]').forEach((el) => {
-    const words = el.innerHTML.trim().split(/\s+(?![^<]*>)/);
-    el.innerHTML = words
-      .map((w) => `<span class="w"><span class="wi">${w}</span></span>`)
-      .join(' ');
+  /* ── Split de titulares en palabras animadas ── */
+  // Recorre los nodos de texto para no romper <em>, <sup> ni imágenes internas.
+  const splitWords = (el) => {
+    let i = 0;
+    const walk = (node) => {
+      Array.from(node.childNodes).forEach((child) => {
+        if (child.nodeType === 1) { walk(child); return; }
+        if (child.nodeType !== 3 || !child.textContent.trim()) return;
+        const frag = document.createDocumentFragment();
+        child.textContent.split(/([ \t\n\r]+)/).forEach((part) => {
+          if (!part) return;
+          if (/^[ \t\n\r]+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); return; }
+          const w = document.createElement('span');
+          w.className = 'w';
+          const wi = document.createElement('span');
+          wi.className = 'wi';
+          wi.style.setProperty('--i', Math.min(i++, 14));
+          wi.textContent = part;
+          w.appendChild(wi);
+          frag.appendChild(w);
+        });
+        child.replaceWith(frag);
+      });
+    };
+    walk(el);
     el.classList.add('split-ready');
-  });
+  };
+  document.querySelectorAll('[data-split]').forEach(splitWords);
+  if (!reduceMotion) {
+    document.querySelectorAll(
+      '.hero-packs h1, .porfolio-head h1, .marca-head h1, .porfolio-copy h2, .pack-title, .combinar-title, .form-title, .paper-card h3, .clipboard h3'
+    ).forEach((el) => { if (!el.classList.contains('split-ready')) splitWords(el); });
+  }
 
   /* ── Reveal on scroll con stagger ── */
   const io = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
       if (!e.isIntersecting) return;
       e.target.classList.add('in');
+      if (e.target._clipKids) e.target._clipKids.forEach((img) => img.classList.add('in'));
       io.unobserve(e.target);
     });
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
 
-  document.querySelectorAll('.reveal, .split-ready').forEach((el) => io.observe(el));
+  if (!reduceMotion) {
+    // imágenes que se descubren con cortina
+    document.querySelectorAll(
+      '.work-media img, .contact-img img, .somos-grid > .reveal > img, .servicios-grid > .reveal > img, .porfolio-grid > .reveal > img, .web-img > img:first-child, .hero-porfolio img'
+    ).forEach((img) => {
+      img.classList.add('clip-reveal');
+      // el observer ignora lo que está recortado, así que se observa al contenedor
+      const box = img.parentElement;
+      (box._clipKids = box._clipKids || []).push(img);
+      io.observe(box);
+    });
+    // listas que entran ítem por ítem
+    document.querySelectorAll('.clipboard ul, .paper-card ul, .combinar-step ul').forEach((ul) => {
+      ul.classList.add('stagger-li');
+      ul.querySelectorAll('li').forEach((li, i) => li.style.setProperty('--i', i));
+    });
+    // líneas que se dibujan
+    document.querySelectorAll('.servicios-list li a, .acordeon details').forEach((el, i, all) => {
+      el.classList.add('draw-line');
+      el.style.setProperty('--i', i);
+    });
+  }
+
+  document.querySelectorAll('.reveal, .split-ready, .stagger-li, .draw-line').forEach((el) => io.observe(el));
 
   // stagger automático dentro de grillas
   document.querySelectorAll('.packs-cards, .branding-cards, .work-grid, .servicios-list, .form-grid, .marca-gallery').forEach((grid) => {
@@ -94,6 +160,74 @@
       if (!ticking) { requestAnimationFrame(parallax); ticking = true; }
     }, { passive: true });
     parallax();
+  }
+
+  /* ── Marquesinas que aceleran (y se invierten) con el scroll ── */
+  if (!reduceMotion) {
+    const tracks = Array.from(document.querySelectorAll('.marquee-track, .strip-track'))
+      .map((t) => t.getAnimations()[0]).filter(Boolean);
+    if (tracks.length) {
+      let prevY = window.scrollY, rate = 1, target = 1, running = false;
+      const tick = () => {
+        target += (1 - target) * 0.06; // vuelve solo a la velocidad normal
+        rate += (target - rate) * 0.12;
+        tracks.forEach((a) => { a.playbackRate = rate; });
+        if (Math.abs(rate - 1) > 0.01 || Math.abs(target - 1) > 0.01) requestAnimationFrame(tick);
+        else { tracks.forEach((a) => { a.playbackRate = 1; }); running = false; }
+      };
+      window.addEventListener('scroll', () => {
+        const dy = window.scrollY - prevY;
+        prevY = window.scrollY;
+        target = Math.max(-5, Math.min(5, 1 + dy * 0.12));
+        if (Math.abs(target) < 1 && dy < 0) target = -1;
+        if (!running) { running = true; requestAnimationFrame(tick); }
+      }, { passive: true });
+    }
+  }
+
+  /* ── Hero del home que sigue al mouse ── */
+  const heroHome = document.querySelector('.hero-home');
+  if (heroHome && !isTouch && !reduceMotion) {
+    const agenda = heroHome.querySelector('.hero-home-agenda');
+    const title = heroHome.querySelector('h1');
+    let tx = 0, ty = 0, cx = 0, cy = 0, raf = 0;
+    const step = () => {
+      cx += (tx - cx) * 0.08;
+      cy += (ty - cy) * 0.08;
+      agenda.style.translate = `${cx * 26}px ${cy * 18}px`;
+      title.style.translate = `${cx * -14}px ${cy * -10}px`;
+      raf = Math.abs(tx - cx) + Math.abs(ty - cy) > 0.001 ? requestAnimationFrame(step) : 0;
+    };
+    heroHome.addEventListener('mousemove', (e) => {
+      const r = heroHome.getBoundingClientRect();
+      tx = (e.clientX - r.left) / r.width - 0.5;
+      ty = (e.clientY - r.top) / r.height - 0.5;
+      if (!raf) raf = requestAnimationFrame(step);
+    });
+    heroHome.addEventListener('mouseleave', () => {
+      tx = 0; ty = 0;
+      if (!raf) raf = requestAnimationFrame(step);
+    });
+  }
+
+  /* ── Tarjetas con inclinación 3D ── */
+  if (!isTouch && !reduceMotion) {
+    document.querySelectorAll('.clipboard, .paper-card').forEach((card) => {
+      card.classList.add('tilt');
+      card.addEventListener('mousemove', (e) => {
+        const r = card.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5;
+        const y = (e.clientY - r.top) / r.height - 0.5;
+        card.classList.add('tilting');
+        card.style.setProperty('--ry', `${x * 8}deg`);
+        card.style.setProperty('--rx', `${y * -8}deg`);
+      });
+      card.addEventListener('mouseleave', () => {
+        card.classList.remove('tilting');
+        card.style.setProperty('--ry', '0deg');
+        card.style.setProperty('--rx', '0deg');
+      });
+    });
   }
 
   /* ── Cursor personalizado (solo desktop) ── */
