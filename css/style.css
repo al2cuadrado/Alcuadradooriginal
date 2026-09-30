@@ -1347,7 +1347,23 @@ body.cursor-hover #cursor-ring{width:62px;height:62px;}
 .bl-logo{width:min(260px,52vw);margin:0 auto 26px;}
 .bl-hero .lead{margin-left:auto;margin-right:auto;}
 .bl-hero .btn{margin-top:38px;}
-.bl-photo{border-radius:14px;box-shadow:0 26px 50px rgba(14,13,11,.2);max-height:640px;width:auto;margin:0 auto;}
+.bl-polaroid{
+  background:#fff;
+  padding:16px 16px 0;
+  width:min(380px,100%);
+  margin:0 auto;
+  transform:rotate(-3deg);
+  box-shadow:0 26px 50px rgba(14,13,11,.22);
+}
+.bl-polaroid img{width:100%;}
+.bl-polaroid figcaption{
+  font-family:var(--serif);
+  font-style:italic;
+  font-weight:600;
+  font-size:1.15rem;
+  text-align:center;
+  padding:14px 0 18px;
+}
 .bl-p2{margin-top:14px;}
 .bl-reverse{grid-template-columns:1fr 1.15fr;}
 .bl-reverse .web-img img{max-width:min(420px,100%);margin:0 auto;}
@@ -1397,7 +1413,7 @@ body.cursor-hover #cursor-ring{width:62px;height:62px;}
   .bl-cards .pack-card,.bl-cards .pack-card:nth-child(4){grid-column:auto;}
   .bl-reverse{grid-template-columns:1fr;}
   .bl-reverse .web-copy{order:2;}
-  .bl-photo{max-height:480px;}
+  .bl-polaroid{width:min(300px,86%);}
 }
 /* con 5 botones en el menú, se achican antes de pasar al menú hamburguesa */
 @media(min-width:901px) and (max-width:1320px){
