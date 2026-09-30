@@ -1340,3 +1340,84 @@ body.cursor-hover #cursor-ring{width:62px;height:62px;}
   body::after{display:none;}
   .clip-reveal,.stagger-li li{clip-path:none!important;scale:none!important;opacity:1!important;translate:none!important;}
 }
+
+/* ============================================================
+   BY LULY
+   ============================================================ */
+.bl-logo{width:min(260px,52vw);margin:0 auto 26px;}
+.bl-hero .lead{margin-left:auto;margin-right:auto;}
+.bl-hero .btn{margin-top:38px;}
+.bl-photo{border-radius:14px;box-shadow:0 26px 50px rgba(14,13,11,.2);max-height:640px;width:auto;margin:0 auto;}
+.bl-p2{margin-top:14px;}
+.bl-reverse{grid-template-columns:1fr 1.15fr;}
+.bl-reverse .web-img img{max-width:min(420px,100%);margin:0 auto;}
+
+/* Por qué branding */
+.bl-why{text-align:center;}
+.bl-reasons{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:44px;
+  margin-top:40px;
+  text-align:left;
+}
+.bl-reason{border-top:1.5px solid var(--negro);padding-top:26px;}
+.bl-reason .step-num{position:static;margin-bottom:18px;}
+.bl-reason h3{
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:1.45rem;
+  line-height:1.15;
+  margin-bottom:12px;
+}
+
+/* Packs: 5 tarjetas, 3 arriba y 2 centradas abajo */
+.bl-cards{grid-template-columns:repeat(6,1fr);}
+.bl-cards .pack-card{grid-column:span 2;}
+.bl-cards .pack-card:nth-child(4){grid-column:2 / span 2;}
+.bl-kicker{
+  text-align:center;
+  font-size:.68rem;
+  font-weight:600;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--gris);
+  margin-bottom:6px;
+}
+.bl-cards .clipboard h3{margin-bottom:4px;}
+.bl-dur{text-align:center;font-size:.8rem;font-weight:500;margin-bottom:16px;}
+.bl-cards .clipboard .pack-desc{margin-bottom:18px;}
+
+/* Link desde Packs */
+.bl-cross{text-align:center;margin-top:56px;}
+
+@media(max-width:900px){
+  .bl-reasons{grid-template-columns:1fr;gap:30px;margin-top:10px;}
+  .bl-cards{grid-template-columns:1fr;}
+  .bl-cards .pack-card,.bl-cards .pack-card:nth-child(4){grid-column:auto;}
+  .bl-reverse{grid-template-columns:1fr;}
+  .bl-reverse .web-copy{order:2;}
+  .bl-photo{max-height:480px;}
+}
+/* con 5 botones en el menú, se achican antes de pasar al menú hamburguesa */
+@media(min-width:901px) and (max-width:1320px){
+  .main-nav{gap:10px;}
+  .site-header .main-nav .pill{padding:10px 24px;}
+}
+@media(min-width:901px) and (max-width:1060px){
+  .site-header{padding-left:28px;padding-right:28px;}
+  .site-header .main-nav .pill{padding:9px 16px;font-size:.84rem;}
+  .nav-right{gap:12px;}
+}
+@media(max-width:900px){
+  .bl-reverse{grid-template-columns:minmax(0,1fr);}
+}
+@media(min-width:1025px){
+  .bl-hero{padding-bottom:250px;}
+  .bl-hero .hp-3{width:min(220px,15vw);bottom:-130px;}
+}
+.bl-why .combinar-title{font-size:clamp(2rem,4.2vw,3.3rem);}
+@media(max-width:900px){
+  .bl-reverse .web-img img{max-width:240px;}
+  .bl-cards .clipboard{padding-top:44px;}
+}
