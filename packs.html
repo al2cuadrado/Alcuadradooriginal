@@ -11,7 +11,7 @@
 <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png"/>
 <link rel="icon" href="favicon.ico" sizes="any"/>
 <link rel="apple-touch-icon" href="assets/img/favicon-180.png"/>
-<link rel="stylesheet" href="css/style.css?v=20260704c"/>
+<link rel="stylesheet" href="css/style.css?v=20260930"/>
 </head>
 <body>
 
@@ -155,7 +155,7 @@
       <div class="combinar-steps">
         <div class="combinar-step">
           <span class="step-num">01</span>
-          <p class="step-head">Cómo se arma<br/>Base (elegís 1):</p>
+          <p class="step-head">Base (elegís 1):</p>
           <ul>
             <li>Social Media Manager (Plan Base o Full)</li>
             <li>Community Manager (Plan Base o Full)</li>
@@ -193,7 +193,6 @@
 <section class="section branding-sec" id="branding">
   <div class="section-inner">
     <img class="branding-film" src="assets/img/branding-film.png" alt=""/>
-    <img class="branding-film branding-film-left" src="assets/img/branding-film-2.jpeg" alt="" onerror="this.style.display='none'"/>
     <div class="branding-head reveal">
       <h2 class="pack-title"><em>Branding</em></h2>
       <p class="lead">Creamos identidades que representan lo que tu marca realmente es: logo, paleta, tipografías y todo lo que la hace reconocible. No armamos algo lindo y listo, construimos una base sólida para que cada pieza futura tenga sentido y coherencia.</p>
@@ -226,7 +225,6 @@
           <li>Templates para feed</li>
           <li>Aplicación de marca</li>
           <li>Portadas de Highlights para Instagram</li>
-          <li>Isotipo / Monograma</li>
         </ul>
         <p class="paper-note">*&nbsp;Ideal si estás por lanzar tu marca y querés comunicar <em>desde&nbsp;el&nbsp;día&nbsp;uno.</em></p>
         <a class="btn" href="contacto.html">¿Trabajamos juntos?</a>
@@ -253,9 +251,9 @@
 <!-- ── Fotografía & video ── -->
 <section class="section foto-sec" id="fotografia" style="padding-bottom:0;">
   <div class="section-inner">
-    <h2 data-split="">Fotografia &amp;video</h2>
+    <h2 data-split="">Fotografía &amp; video</h2>
     <p class="lead reveal">Producimos contenido fotográfico a medida de cada marca: productos, espacios, equipo o servicios. Buscamos que cada imagen cuente algo, no que solo ilustre, para que tu material visual sea una herramienta real de comunicación.</p>
-    <div class="reveal"><a class="btn" href="contacto.html">Lo necesito!</a></div>
+    <div class="reveal"><a class="btn" href="contacto.html">¡Lo necesito!</a></div>
   </div>
 </section>
 <img class="foto-full" src="assets/img/fotos-videos.jpg" alt="Cámara Canon en blanco y negro"/>
@@ -272,9 +270,9 @@
       <input type="hidden" name="subject" value="Nueva consulta desde alcuadrado — Packs"/>
       <input type="checkbox" name="botcheck" style="display:none"/>
       <div class="form-grid">
-        <div class="field"><label>( Nombre )*</label><input type="text" name="nombre" required/></div>
-        <div class="field"><label>( Email )*</label><input type="email" name="email" required/></div>
-        <div class="field"><label>( Servicio )*</label><select name="servicio" required>
+        <div class="field"><label for="f-nombre">( Nombre )*</label><input id="f-nombre" type="text" name="nombre" required/></div>
+        <div class="field"><label for="f-email">( Email )*</label><input id="f-email" type="email" name="email" required/></div>
+        <div class="field"><label for="f-servicio">( Servicio )*</label><select id="f-servicio" name="servicio" required>
           <option value="" disabled selected>Elegí una opción</option>
           <option value="Branding">Branding</option>
           <option value="Social Media">Social Media</option>
@@ -284,8 +282,8 @@
           <option value="Diseño">Diseño</option>
           <option value="Otro / varios servicios">Otro / varios servicios</option>
         </select></div>
-        <div class="field"><label>( Teléfono / WhatsApp )*</label><input type="tel" name="telefono" required/></div>
-        <div class="field full"><label>( Cuéntanos más sobre tu proyecto o marca )*</label><textarea name="mensaje" required></textarea></div>
+        <div class="field"><label for="f-telefono">( Teléfono / WhatsApp )*</label><input id="f-telefono" type="tel" name="telefono" required/></div>
+        <div class="field full"><label for="f-mensaje">( Cuéntanos más sobre tu proyecto o marca )*</label><textarea id="f-mensaje" name="mensaje" required></textarea></div>
       </div>
       <p class="form-note">Al enviar este formulario, acepta que almacenemos sus datos para gestionar su consulta. Consulte nuestra Política de privacidad.</p>
       <div class="form-send"><button class="btn" type="submit">ENVIAR</button></div>

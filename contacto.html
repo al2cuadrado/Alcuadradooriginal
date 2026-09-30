@@ -11,7 +11,7 @@
 <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png"/>
 <link rel="icon" href="favicon.ico" sizes="any"/>
 <link rel="apple-touch-icon" href="assets/img/favicon-180.png"/>
-<link rel="stylesheet" href="css/style.css?v=20260704c"/>
+<link rel="stylesheet" href="css/style.css?v=20260930"/>
 </head>
 <body>
 
@@ -45,9 +45,9 @@
       <input type="hidden" name="subject" value="Nueva consulta desde alcuadrado — Hablamos"/>
       <input type="checkbox" name="botcheck" style="display:none"/>
       <div class="form-grid">
-        <div class="field"><label>( Nombre )*</label><input type="text" name="nombre" required/></div>
-        <div class="field"><label>( Email )*</label><input type="email" name="email" required/></div>
-        <div class="field"><label>( Servicio )*</label><select name="servicio" required>
+        <div class="field"><label for="f-nombre">( Nombre )*</label><input id="f-nombre" type="text" name="nombre" required/></div>
+        <div class="field"><label for="f-email">( Email )*</label><input id="f-email" type="email" name="email" required/></div>
+        <div class="field"><label for="f-servicio">( Servicio )*</label><select id="f-servicio" name="servicio" required>
           <option value="" disabled selected>Elegí una opción</option>
           <option value="Branding">Branding</option>
           <option value="Social Media">Social Media</option>
@@ -57,8 +57,8 @@
           <option value="Diseño">Diseño</option>
           <option value="Otro / varios servicios">Otro / varios servicios</option>
         </select></div>
-        <div class="field"><label>( Teléfono / WhatsApp )*</label><input type="tel" name="telefono" required/></div>
-        <div class="field full"><label>( Cuéntanos más sobre tu proyecto o marca )*</label><textarea name="mensaje" required></textarea></div>
+        <div class="field"><label for="f-telefono">( Teléfono / WhatsApp )*</label><input id="f-telefono" type="tel" name="telefono" required/></div>
+        <div class="field full"><label for="f-mensaje">( Cuéntanos más sobre tu proyecto o marca )*</label><textarea id="f-mensaje" name="mensaje" required></textarea></div>
       </div>
       <p class="form-note">Al enviar este formulario, acepta que almacenemos sus datos para gestionar su consulta. Consulte nuestra Política de privacidad.</p>
       <div class="form-send"><button class="btn" type="submit">ENVIAR</button></div>
