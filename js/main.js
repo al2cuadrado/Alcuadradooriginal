@@ -348,10 +348,12 @@
   // se mandan como antes por Web3Forms, así nunca se pierde una consulta.
   const web3forms = async (data) => {
     if (!data.access_key) return false;
+    const limpio = {};
+    Object.keys(data).forEach((k) => { if (!k.startsWith('_') && k !== 'cf-turnstile-response') limpio[k] = data[k]; });
     const res = await fetch('https://api.web3forms.com/submit', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify(data),
+      body: JSON.stringify(limpio),
     });
     const json = await res.json().catch(() => ({}));
     return !!json.success;
