@@ -138,6 +138,7 @@ export function irA(vista, sub) {
   document.title = `${v.titulo} · Panel (al)²cuadrado`;
 }
 window.addEventListener('hashchange', () => {
+  if (!E.sitio) return; // todavía cargando
   const [v, sub] = decodeURIComponent(location.hash.slice(1)).split('/');
   if (VISTAS[v] && VISTAS[v].puede(E.usuario) && (v !== E.vista || (sub || '') !== E.sub)) irA(v, sub);
 });
