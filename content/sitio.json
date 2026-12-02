@@ -1,0 +1,2003 @@
+{
+  "version": 1,
+  "actualizado": "2026-09-30",
+  "general": {
+    "nombre": "(al)²cuadrado",
+    "email": "alcuadrado.st@gmail.com",
+    "whatsapp": "5491160169886",
+    "instagram": "https://www.instagram.com/studio.al2/",
+    "gracias": {
+      "titulo": "¡Gracias por escribirnos!",
+      "texto": "Recibimos tu mensaje y te contactaremos muy pronto. Mientras tanto, podés seguirnos en <a href=\"https://www.instagram.com/studio.al2/\" target=\"_blank\" rel=\"noopener\">Instagram</a> para ver lo que estamos creando.",
+      "boton": "¡Genial!"
+    },
+    "error_formulario": "Hubo un problema al enviar. Escribinos a alcuadrado.st@gmail.com"
+  },
+  "tema": {},
+  "menu": {
+    "whatsapp": true,
+    "items": [
+      {
+        "texto": "Home",
+        "link": "index.html",
+        "sub": []
+      },
+      {
+        "texto": "Packs",
+        "link": "packs.html",
+        "sub": []
+      },
+      {
+        "texto": "Hablamos",
+        "link": "contacto.html",
+        "sub": []
+      },
+      {
+        "texto": "Porfolio",
+        "link": "porfolio.html",
+        "sub": []
+      },
+      {
+        "texto": "By Luly",
+        "link": "byluly.html",
+        "sub": []
+      }
+    ]
+  },
+  "pie": {
+    "usar_menu": true,
+    "links": [],
+    "grupos": [
+      {
+        "titulo": "Síguenos",
+        "links": [
+          {
+            "texto": "Instagram",
+            "link": "https://www.instagram.com/studio.al2/"
+          }
+        ]
+      },
+      {
+        "titulo": "Escribinos",
+        "links": [
+          {
+            "texto": "Whatsapp",
+            "link": "https://wa.me/5491160169886"
+          },
+          {
+            "texto": "Email",
+            "link": "mailto:alcuadrado.st@gmail.com"
+          }
+        ]
+      }
+    ],
+    "legal": ""
+  },
+  "colecciones": {
+    "marcas": {
+      "nombre": "Marcas del porfolio",
+      "items": [
+        {
+          "id": "vive-liviano",
+          "slug": "vive-liviano",
+          "nombre": "Vive Liviano",
+          "titulo_grilla": "Vive liviano",
+          "etiqueta": "Identidad de marca y Social Media",
+          "descripcion": "Vive Liviano es un espacio de bienestar pensado para mujeres que buscan reconectar consigo mismas a través de talleres, nutrición consciente y experiencias guiadas como mindfulness. AL² (Agus y Luly) desarrolló la identidad visual completa de la marca —logo, paleta de colores y tarjetería— y se encargó de la gestión integral de redes sociales: planificación de contenido, piezas gráficas (agendas semanales, flyers informativos) y comunicación de eventos.",
+          "portada": "assets/img/vive-liviano/vive-liviano-04.jpg",
+          "portada_alt": "Tarjetas personales de Vive Liviano",
+          "fotos": [
+            {
+              "src": "assets/img/vive-liviano/vive-liviano-04.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/vive-liviano/vive-liviano-06.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/vive-liviano/vive-liviano-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/vive-liviano/vive-liviano-02.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/vive-liviano/vive-liviano-03.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/vive-liviano/vive-liviano-05.jpg",
+              "alt": ""
+            }
+          ]
+        },
+        {
+          "id": "flash-de-vida",
+          "slug": "flash-de-vida",
+          "nombre": "Flash de Vida",
+          "titulo_grilla": "Flash de Vida",
+          "etiqueta": "Identidad de marca",
+          "descripcion": "Flash de Vida es el estudio de fotografía de Florencia Mirna, especializado en capturar momentos y retratos con una mirada cálida y cercana. Para este proyecto, AL² (Agus y Luly) desarrolló la identidad visual completa de la marca: logo, paleta de colores, tipografía y un sistema de recursos gráficos pensado para acompañar su contenido en redes y piezas de papelería, como la tarjeta personal. La estética se construyó en torno a una paleta vibrante de rosas, naranjas y turquesas, con formas orgánicas y una tipografía juguetona que refleja la personalidad espontánea y emotiva de la marca.",
+          "portada": "assets/img/flash-de-vida/flash-de-vida-05.png",
+          "portada_alt": "Logo de Flash de Vida",
+          "fotos": [
+            {
+              "src": "assets/img/flash-de-vida/flash-de-vida-05.png",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/flash-de-vida/flash-de-vida-01.png",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/flash-de-vida/flash-de-vida-02.png",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/flash-de-vida/flash-de-vida-03.png",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/flash-de-vida/flash-de-vida-04.png",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/flash-de-vida/flash-de-vida-06.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/flash-de-vida/flash-de-vida-07.jpg",
+              "alt": ""
+            }
+          ]
+        },
+        {
+          "id": "rosetta-caffe",
+          "slug": "rosetta-caffe",
+          "nombre": "Rosetta Caffe",
+          "titulo_grilla": "Rosetta Caffe",
+          "etiqueta": "Identidad de marca",
+          "descripcion": "Rosetta Caffe es una cafetería con espíritu cálido y cercano: café, charlas y momentos. AL² (Agus y Luly) desarrolló su identidad visual completa —logo, paleta de colores e ilustraciones propias— aplicada al menú, la tarjetería y las piezas de comunicación de la marca.",
+          "portada": "assets/img/rosetta-caffe/rosetta-caffe-01.jpg",
+          "portada_alt": "Logo de Rosetta Caffe sobre croissant",
+          "fotos": [
+            {
+              "src": "assets/img/rosetta-caffe/rosetta-caffe-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/rosetta-caffe/rosetta-caffe-02.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/rosetta-caffe/rosetta-caffe-03.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/rosetta-caffe/rosetta-caffe-04.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/rosetta-caffe/rosetta-caffe-05.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/rosetta-caffe/rosetta-caffe-06.jpg",
+              "alt": ""
+            }
+          ]
+        },
+        {
+          "id": "enimar",
+          "slug": "enimar",
+          "nombre": "Enimar",
+          "titulo_grilla": "Enimar",
+          "etiqueta": "Identidad de marca, diseño y desarrollo web",
+          "descripcion": "Enimar es una empresa con más de 25 años de trayectoria en la distribución de materias primas industriales (cauchos, films, coatings y aditivos), con operación en Argentina, Chile y Uruguay. Para este proyecto, AL² (Agus y Luly) desarrolló la identidad visual completa de la marca, desde el diseño del logo hasta la construcción de un sistema gráfico coherente para todas sus piezas. El trabajo incluyó diseño UI/UX y desarrollo del sitio web institucional, pensado para comunicar la trayectoria y solidez de la empresa frente a sus clientes industriales, además de un set de piezas gráficas para redes sociales que extienden esa misma identidad al contenido digital del día a día.",
+          "portada": "assets/img/enimar/enimar-02.jpg",
+          "portada_alt": "Cartelería de Enimar",
+          "fotos": [
+            {
+              "src": "assets/img/enimar/enimar-02.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/enimar/enimar-06.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/enimar/enimar-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/enimar/enimar-03.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/enimar/enimar-04.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/enimar/enimar-05.jpg",
+              "alt": ""
+            }
+          ]
+        },
+        {
+          "id": "aura-tropical",
+          "slug": "aura-tropical",
+          "nombre": "Aura Tropical",
+          "titulo_grilla": "Aura Tropical",
+          "etiqueta": "Identidad de marca",
+          "descripcion": "Aura Tropical es una marca de moda de baño inspirada en la belleza de la naturaleza tropical. AL² (Agus y Luly) desarrolló su identidad visual completa: logo en caligrafía, paleta de tonos tierra y verdes, y un sistema gráfico editorial aplicado a tarjetería, packaging y piezas de comunicación de marca.",
+          "portada": "assets/img/aura-tropical/aura-tropical-04.jpg",
+          "portada_alt": "Cartel de Aura Tropical",
+          "fotos": [
+            {
+              "src": "assets/img/aura-tropical/aura-tropical-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/aura-tropical/aura-tropical-07.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/aura-tropical/aura-tropical-05.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/aura-tropical/aura-tropical-04.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/aura-tropical/aura-tropical-06.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/aura-tropical/aura-tropical-02.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/aura-tropical/aura-tropical-03.jpg",
+              "alt": ""
+            }
+          ]
+        },
+        {
+          "id": "alegria-bewell",
+          "slug": "alegria-bewell",
+          "nombre": "Alegria Be-Well",
+          "titulo_grilla": "Alegria Bewell",
+          "etiqueta": "Identidad de marca y Social Media",
+          "descripcion": "Alegria Be-Well es el espacio de Gabriela Bg, psicoterapeuta y coach de vida, enfocado en acompañar el bienestar emocional con alegría y propósito. AL² (Agus y Luly) desarrolló su identidad visual completa —logo, paleta de colores y aplicaciones en papelería y merchandising— y se encarga de la gestión integral de redes sociales, incluyendo piezas gráficas, contenido audiovisual y comunicación de la comunidad de la marca.",
+          "portada": "assets/img/alegria-bewell/alegria-bewell-07.jpg",
+          "portada_alt": "Web de Alegria Bewell en una laptop",
+          "fotos": [
+            {
+              "src": "assets/img/alegria-bewell/alegria-bewell-07.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/alegria-bewell/alegria-bewell-03.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/alegria-bewell/alegria-bewell-02.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/alegria-bewell/alegria-bewell-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/alegria-bewell/alegria-bewell-04.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/alegria-bewell/alegria-bewell-05.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/alegria-bewell/alegria-bewell-06.jpg",
+              "alt": ""
+            }
+          ]
+        },
+        {
+          "id": "champion",
+          "slug": "champion",
+          "nombre": "Champion Barbería",
+          "titulo_grilla": "Champion Barbería",
+          "etiqueta": "Identidad de marca",
+          "descripcion": "Champion es una barbería con identidad clásica y masculina, fundada en 2019. AL² (Agus y Luly) desarrolló su identidad visual completa: isologo con navaja y estrellas, variantes de logo, paleta de azul marino y dorado, e ilustraciones a mano de herramientas de barbería (tijeras, navaja, peine, brocha) que conforman un sistema gráfico distintivo aplicado a piezas de papelería y redes sociales.",
+          "portada": "assets/img/champion/champion-01.jpg",
+          "portada_alt": "Identidad de Champion Barbería",
+          "fotos": [
+            {
+              "src": "assets/img/champion/champion-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/champion/champion-04.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/champion/champion-05.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/champion/champion-06.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/champion/champion-07.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/champion/champion-08.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/champion/champion-09.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/champion/champion-10.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/champion/champion-02.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/champion/champion-03.jpg",
+              "alt": ""
+            }
+          ]
+        },
+        {
+          "id": "la-charcuteria",
+          "slug": "la-charcuteria",
+          "nombre": "La Charcuteria",
+          "titulo_grilla": "La Charcuteria",
+          "etiqueta": "Identidad de marca",
+          "descripcion": "La Charcuteria es un local especializado en tablas de fiambres, quesos y vinos. AL² (Agus y Luly) desarrolló su identidad visual: logo con ilustraciones hechas a mano, tipografía editorial y una paleta cálida en verde oscuro y crudo, aplicada a la cartelería del local y al menú.",
+          "portada": "assets/img/la-charcuteria/la-charcuteria-01.jpg",
+          "portada_alt": "Fachada de La Charcuteria",
+          "fotos": [
+            {
+              "src": "assets/img/la-charcuteria/la-charcuteria-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/la-charcuteria/la-charcuteria-02.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/la-charcuteria/la-charcuteria-03.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/la-charcuteria/la-charcuteria-04.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/la-charcuteria/la-charcuteria-05.jpg",
+              "alt": ""
+            }
+          ]
+        },
+        {
+          "id": "soyma",
+          "slug": "soyma",
+          "nombre": "SoyMa Consultora",
+          "titulo_grilla": "SoyMa Consultora",
+          "etiqueta": "Identidad de marca y plantillas para redes",
+          "descripcion": "SoyMa es una consultora especializada en seguridad e higiene laboral y cuidado ambiental. AL² (Agus y Luly) desarrolló su identidad visual completa —logo, paleta de colores y patrón gráfico de marca— junto con un sistema de plantillas pensado para que el equipo de SoyMa pueda generar contenido para redes sociales de forma autónoma, manteniendo la coherencia visual en cada pieza.",
+          "portada": "assets/img/soyma/soyma-10.png",
+          "portada_alt": "Logo de SoyMa Consultora",
+          "fotos": [
+            {
+              "src": "assets/img/soyma/soyma-10.png",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/soyma/soyma-07.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/soyma/soyma-11.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/soyma/soyma-12.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/soyma/soyma-13.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/soyma/soyma-06.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/soyma/soyma-08.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/soyma/soyma-09.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/soyma/soyma-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/soyma/soyma-03.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/soyma/soyma-04.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/soyma/soyma-05.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/soyma/soyma-02.jpg",
+              "alt": ""
+            }
+          ]
+        },
+        {
+          "id": "rhesus",
+          "slug": "rhesus",
+          "nombre": "Rhesus",
+          "titulo_grilla": "Rhesus",
+          "etiqueta": "Comunicación de evento",
+          "descripcion": "Rhesus es una banda de rock que nos convocó para diseñar la difusión de su show en vivo en Makena, junto a la banda invitada Ectasy. AL² (Agus y Luly) desarrolló el set de piezas gráficas para redes sociales —flyer principal, historias con horarios y datos del evento— con una estética oscura y de alto impacto, fiel a la identidad sonora de la banda.",
+          "portada": "assets/img/rhesus/rhesus-03.jpg",
+          "portada_alt": "Flyer del show de Rhesus",
+          "fotos": [
+            {
+              "src": "assets/img/rhesus/rhesus-03.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/rhesus/rhesus-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/rhesus/rhesus-02.jpg",
+              "alt": ""
+            }
+          ]
+        }
+      ]
+    },
+    "packs": {
+      "nombre": "Packs y planes",
+      "grupos": [
+        {
+          "id": "social-media",
+          "nombre": "Social media"
+        },
+        {
+          "id": "community-manager",
+          "nombre": "Community manager"
+        },
+        {
+          "id": "branding",
+          "nombre": "Branding (AL²)"
+        },
+        {
+          "id": "byluly",
+          "nombre": "Packs de By Luly"
+        }
+      ],
+      "items": [
+        {
+          "id": "sm-base",
+          "grupo": "social-media",
+          "nombre": "Base<em>AL</em><sup>2</sup>",
+          "kicker": "",
+          "duracion": "",
+          "descripcion": "",
+          "destacado": "",
+          "incluye": [
+            "Auditoría inicial de la cuenta.",
+            "Diseño de piezas gráficas (2 por semana)",
+            "Redacción de copies",
+            "Calendario de contenido mensual",
+            "Programación y posteo",
+            "Gestión de comentarios y DMs",
+            "Reels con edición incluida (1 por semana)."
+          ],
+          "nota": "*(no incluye Sesión de contenido mensual; las publicidades pagas (Meta Ads) se cotizan por separado)",
+          "precio": "",
+          "pack": "",
+          "boton": {
+            "texto": "Cotizar",
+            "link": "contacto.html"
+          }
+        },
+        {
+          "id": "sm-crecimiento",
+          "grupo": "social-media",
+          "nombre": "Crecimiento<em>AL</em><sup>2</sup>",
+          "kicker": "",
+          "duracion": "",
+          "descripcion": "",
+          "destacado": "",
+          "incluye": [
+            "Auditoría inicial de la cuenta.",
+            "Diseño de piezas gráficas (3 por semana)",
+            "Redacción de copies",
+            "Calendario de contenido mensual",
+            "Programación y posteo",
+            "Gestión de comentarios y DMs",
+            "Reels con edición incluida (1 por semana)."
+          ],
+          "nota": "*(no incluye Sesión de contenido mensual; las publicidades pagas (Meta Ads) se cotizan por separado)",
+          "precio": "",
+          "pack": "",
+          "boton": {
+            "texto": "Cotizar",
+            "link": "contacto.html"
+          }
+        },
+        {
+          "id": "sm-personalizable",
+          "grupo": "social-media",
+          "nombre": "Personalizable<em>AL</em><sup>2</sup>",
+          "kicker": "",
+          "duracion": "",
+          "descripcion": "Armamos un plan a medida de lo que tu marca necesita: sin frecuencias fijas ni entregables estándar. Diseñamos las piezas, escribimos los copies, programamos la publicación y gestionamos comentarios y DMs, ajustando cada detalle según tus objetivos y tu ritmo. Ideal si tu cuenta necesita algo que no entra en un pack cerrado.",
+          "destacado": "",
+          "incluye": [],
+          "nota": "",
+          "precio": "",
+          "pack": "",
+          "boton": {
+            "texto": "Cotizar",
+            "link": "contacto.html"
+          }
+        },
+        {
+          "id": "cm-base",
+          "grupo": "community-manager",
+          "nombre": "<em>Plan Base</em>",
+          "kicker": "",
+          "duracion": "",
+          "descripcion": "Para marcas que necesitan presencia activa y cuidada, sin tanto volumen",
+          "destacado": "",
+          "incluye": [
+            "Gestión de 1 red social (Instagram o la que definan)",
+            "Respuesta a comentarios y mensajes directos (moderación 1 vez al día, en horario laboral)",
+            "Stories interactivas 2 veces a la semana (encuestas, preguntas, etc.)",
+            "Reporte mensual básico de interacciones",
+            "Tiempo de respuesta: dentro de las 24 hs hábiles"
+          ],
+          "nota": "",
+          "precio": "",
+          "pack": "",
+          "boton": {
+            "texto": "Cotizamos",
+            "link": "contacto.html"
+          }
+        },
+        {
+          "id": "cm-full",
+          "grupo": "community-manager",
+          "nombre": "<em>Plan Full</em>",
+          "kicker": "",
+          "duracion": "",
+          "descripcion": "Para marcas que buscan una comunidad activa y en crecimiento constante",
+          "destacado": "",
+          "incluye": [
+            "Gestión de 1/2 redes sociales (Instagram + otra a elección)",
+            "Moderación y respuesta 2 veces al día, incluyendo fines de semana",
+            "Stories diarias + dinámicas de comunidad (concursos, encuestas, UGC)",
+            "Gestión de crisis o comentarios sensibles con protocolo definido",
+            "Reporte quincenal con métricas de engagement y sugerencias de mejora",
+            "Tiempo de respuesta: dentro de las 4-6 hs hábiles"
+          ],
+          "nota": "",
+          "precio": "",
+          "pack": "",
+          "boton": {
+            "texto": "Cotizamos",
+            "link": "contacto.html"
+          }
+        },
+        {
+          "id": "br-core",
+          "grupo": "branding",
+          "nombre": "Al Cuadrado <em>Core</em>",
+          "kicker": "",
+          "duracion": "",
+          "descripcion": "La base estratégica y visual para construir una marca sólida.",
+          "destacado": "",
+          "incluye": [
+            "Dirección creativa de marca",
+            "Valores y personalidad",
+            "Tono de voz",
+            "Logotipo principal",
+            "Logotipo secundario",
+            "Isotipo / Monograma",
+            "Definición de paleta cromática",
+            "Familias tipográficas",
+            "Texturas y patrones",
+            "Estilo fotográfico",
+            "Brandbook"
+          ],
+          "nota": "",
+          "precio": "",
+          "pack": "",
+          "boton": {
+            "texto": "¡Lo necesito!",
+            "link": "contacto.html"
+          }
+        },
+        {
+          "id": "br-plus",
+          "grupo": "branding",
+          "nombre": "Al Cuadrado <em>Plus</em>",
+          "kicker": "",
+          "duracion": "",
+          "descripcion": "Una identidad completa con todas las herramientas listas para comunicar.",
+          "destacado": "Incluye todo lo del Core, más:",
+          "incluye": [
+            "Templates para historias",
+            "Templates para feed",
+            "Aplicación de marca",
+            "Portadas de Highlights para Instagram"
+          ],
+          "nota": "*&nbsp;Ideal si estás por lanzar tu marca y querés comunicar <em>desde&nbsp;el&nbsp;día&nbsp;uno.</em>",
+          "precio": "",
+          "pack": "",
+          "boton": {
+            "texto": "¿Trabajamos juntos?",
+            "link": "contacto.html"
+          }
+        },
+        {
+          "id": "bl-core",
+          "grupo": "byluly",
+          "nombre": "<em>The Core</em>",
+          "kicker": "Branding",
+          "duracion": "Duración: 4 semanas",
+          "descripcion": "Para marcas que recién arrancan y necesitan una base clara, sin gastar de más.",
+          "destacado": "",
+          "incluye": [
+            "Estrategia de marca y dirección creativa",
+            "2 propuestas de moodboard",
+            "Identidad visual completa",
+            "Manual de marca",
+            "Regalo: 6 destacadas para Instagram"
+          ],
+          "nota": "",
+          "precio": "",
+          "pack": "By Luly — The Core",
+          "boton": {
+            "texto": "Lo necesito",
+            "link": "#contacto"
+          }
+        },
+        {
+          "id": "bl-object",
+          "grupo": "byluly",
+          "nombre": "<em>The Object</em>",
+          "kicker": "Branding + Packaging",
+          "duracion": "Duración: 4 semanas",
+          "descripcion": "Para marcas que se tocan: locales, productos, envíos. Que abrir tu marca también sea una experiencia.",
+          "destacado": "",
+          "incluye": [
+            "Todo lo de The Core",
+            "Packaging: hasta 6 piezas a elección (cajas, vasos, bolsas, ploteos, merch…)",
+            "Planos guía listos para imprimir"
+          ],
+          "nota": "",
+          "precio": "",
+          "pack": "By Luly — The Object",
+          "boton": {
+            "texto": "Lo necesito",
+            "link": "#contacto"
+          }
+        },
+        {
+          "id": "bl-voice",
+          "grupo": "byluly",
+          "nombre": "<em>The Voice</em>",
+          "kicker": "Branding + Social media",
+          "duracion": "Duración: 4 semanas",
+          "descripcion": "Para marcas que venden y se muestran en redes: dejás de pelearte con el diseño y te enfocás en contar lo que hacés.",
+          "destacado": "",
+          "incluye": [
+            "Todo lo de The Core",
+            "Plantillas editables en Illustrator o Canva",
+            "9 posts + 4 historias + 2 portadas de reels"
+          ],
+          "nota": "",
+          "precio": "",
+          "pack": "By Luly — The Voice",
+          "boton": {
+            "texto": "Lo necesito",
+            "link": "#contacto"
+          }
+        },
+        {
+          "id": "bl-space",
+          "grupo": "byluly",
+          "nombre": "<em>The Space</em>",
+          "kicker": "Branding + Web",
+          "duracion": "Duración: 4 semanas",
+          "descripcion": "Tus redes son la vidriera, tu web es tu casa. Identidad y web juntas, hablando el mismo idioma.",
+          "destacado": "",
+          "incluye": [
+            "Todo lo de The Core",
+            "Landing page, web profesional (hasta 5 páginas) o tienda online",
+            "Responsive, SEO básico y contacto por WhatsApp"
+          ],
+          "nota": "",
+          "precio": "",
+          "pack": "By Luly — The Space",
+          "boton": {
+            "texto": "Lo necesito",
+            "link": "#contacto"
+          }
+        },
+        {
+          "id": "bl-universe",
+          "grupo": "byluly",
+          "nombre": "<em>The Universe</em>",
+          "kicker": "Branding + Packaging + Social media",
+          "duracion": "Duración: 5 semanas",
+          "descripcion": "El pack completo para marcas que quieren salir al mundo con todo listo.",
+          "destacado": "",
+          "incluye": [
+            "Todo lo de The Core",
+            "Packaging con planos guía (puede incluir menú)",
+            "Plantillas para redes sociales"
+          ],
+          "nota": "",
+          "precio": "",
+          "pack": "By Luly — The Universe",
+          "boton": {
+            "texto": "Lo necesito",
+            "link": "#contacto"
+          }
+        }
+      ]
+    }
+  },
+  "formularios": {
+    "contacto": {
+      "nombre": "Contacto (con Community Manager)",
+      "asunto": "Nueva consulta desde alcuadrado",
+      "campos": [
+        {
+          "nombre": "nombre",
+          "etiqueta": "( Nombre )*",
+          "tipo": "text",
+          "requerido": true,
+          "ancho": "medio"
+        },
+        {
+          "nombre": "email",
+          "etiqueta": "( Email )*",
+          "tipo": "email",
+          "requerido": true,
+          "ancho": "medio"
+        },
+        {
+          "nombre": "servicio",
+          "etiqueta": "( Servicio )*",
+          "tipo": "select",
+          "requerido": true,
+          "ancho": "medio",
+          "placeholder": "Elegí una opción",
+          "opciones": [
+            {
+              "valor": "Branding",
+              "texto": "Branding"
+            },
+            {
+              "valor": "Social Media",
+              "texto": "Social Media"
+            },
+            {
+              "valor": "Community Manager",
+              "texto": "Community Manager"
+            },
+            {
+              "valor": "Desarrollo web",
+              "texto": "Desarrollo web"
+            },
+            {
+              "valor": "Fotografía y Video",
+              "texto": "Fotografía & Video"
+            },
+            {
+              "valor": "Diseño",
+              "texto": "Diseño"
+            },
+            {
+              "valor": "Otro / varios servicios",
+              "texto": "Otro / varios servicios"
+            }
+          ]
+        },
+        {
+          "nombre": "telefono",
+          "etiqueta": "( Teléfono / WhatsApp )*",
+          "tipo": "tel",
+          "requerido": true,
+          "ancho": "medio"
+        },
+        {
+          "nombre": "mensaje",
+          "etiqueta": "( Cuéntanos más sobre tu proyecto o marca )*",
+          "tipo": "textarea",
+          "requerido": true,
+          "ancho": "completo"
+        }
+      ],
+      "nota": "Al enviar este formulario, acepta que almacenemos sus datos para gestionar su consulta. Consulte nuestra Política de privacidad.",
+      "boton": "ENVIAR"
+    },
+    "contacto-home": {
+      "nombre": "Contacto del Home",
+      "asunto": "Nueva consulta desde alcuadrado",
+      "campos": [
+        {
+          "nombre": "nombre",
+          "etiqueta": "( Nombre )*",
+          "tipo": "text",
+          "requerido": true,
+          "ancho": "medio"
+        },
+        {
+          "nombre": "email",
+          "etiqueta": "( Email )*",
+          "tipo": "email",
+          "requerido": true,
+          "ancho": "medio"
+        },
+        {
+          "nombre": "servicio",
+          "etiqueta": "( Servicio )*",
+          "tipo": "select",
+          "requerido": true,
+          "ancho": "medio",
+          "placeholder": "Elegí una opción",
+          "opciones": [
+            {
+              "valor": "Branding",
+              "texto": "Branding"
+            },
+            {
+              "valor": "Social Media",
+              "texto": "Social Media"
+            },
+            {
+              "valor": "Desarrollo web",
+              "texto": "Desarrollo web"
+            },
+            {
+              "valor": "Fotografía y Video",
+              "texto": "Fotografía & Video"
+            },
+            {
+              "valor": "Diseño",
+              "texto": "Diseño"
+            },
+            {
+              "valor": "Otro / varios servicios",
+              "texto": "Otro / varios servicios"
+            }
+          ]
+        },
+        {
+          "nombre": "telefono",
+          "etiqueta": "( Teléfono / WhatsApp )*",
+          "tipo": "tel",
+          "requerido": true,
+          "ancho": "medio"
+        },
+        {
+          "nombre": "mensaje",
+          "etiqueta": "( Cuéntanos más sobre tu proyecto o marca )*",
+          "tipo": "textarea",
+          "requerido": true,
+          "ancho": "completo"
+        }
+      ],
+      "nota": "Al enviar este formulario, acepta que almacenemos sus datos para gestionar su consulta. Consulte nuestra Política de privacidad.",
+      "boton": "ENVIAR"
+    },
+    "byluly": {
+      "nombre": "Contacto de By Luly",
+      "asunto": "Nueva consulta desde alcuadrado",
+      "campos": [
+        {
+          "nombre": "nombre",
+          "etiqueta": "( Nombre )*",
+          "tipo": "text",
+          "requerido": true,
+          "ancho": "medio"
+        },
+        {
+          "nombre": "email",
+          "etiqueta": "( Email )*",
+          "tipo": "email",
+          "requerido": true,
+          "ancho": "medio"
+        },
+        {
+          "nombre": "servicio",
+          "etiqueta": "( Servicio )*",
+          "tipo": "select",
+          "requerido": true,
+          "ancho": "medio",
+          "placeholder": "Elegí una opción",
+          "opciones": [
+            {
+              "valor": "By Luly — The Core",
+              "texto": "The Core (branding)"
+            },
+            {
+              "valor": "By Luly — The Object",
+              "texto": "The Object (branding + packaging)"
+            },
+            {
+              "valor": "By Luly — The Voice",
+              "texto": "The Voice (branding + social media)"
+            },
+            {
+              "valor": "By Luly — The Space",
+              "texto": "The Space (branding + web)"
+            },
+            {
+              "valor": "By Luly — The Universe",
+              "texto": "The Universe (branding + packaging + social media)"
+            },
+            {
+              "valor": "By Luly — Contratá a tu diseñadora",
+              "texto": "Contratá a tu diseñadora"
+            },
+            {
+              "valor": "By Luly — Producciones",
+              "texto": "Producciones de foto y video"
+            },
+            {
+              "valor": "Otro / varios servicios",
+              "texto": "Otro / varios servicios"
+            }
+          ]
+        },
+        {
+          "nombre": "telefono",
+          "etiqueta": "( Teléfono / WhatsApp )*",
+          "tipo": "tel",
+          "requerido": true,
+          "ancho": "medio"
+        },
+        {
+          "nombre": "mensaje",
+          "etiqueta": "( Cuéntanos más sobre tu proyecto o marca )*",
+          "tipo": "textarea",
+          "requerido": true,
+          "ancho": "completo"
+        }
+      ],
+      "nota": "Al enviar este formulario, acepta que almacenemos sus datos para gestionar su consulta. Consulte nuestra Política de privacidad.",
+      "boton": "ENVIAR"
+    }
+  },
+  "bloques": [],
+  "medios": {},
+  "ajustes": {
+    "dominio": "https://somosalcuadrado.com",
+    "web3forms_key": "7675a9cd-76a6-42dc-9482-07642915cbb4",
+    "turnstile_site_key": "",
+    "destinatario": "alcuadrado.st@gmail.com",
+    "redirecciones": [],
+    "analytics": {
+      "ga": "",
+      "pixel": ""
+    },
+    "verificacion": {
+      "google": "",
+      "meta": ""
+    },
+    "aviso": {
+      "activo": false,
+      "texto": "",
+      "link": ""
+    },
+    "popup": {
+      "activo": false,
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "boton": "",
+      "link": "",
+      "retraso": 5,
+      "paginas": "todas"
+    },
+    "mantenimiento": {
+      "activo": false,
+      "titulo": "Volvemos enseguida",
+      "texto": "Estamos haciendo cambios en la web. Mientras tanto, escribinos por WhatsApp o Instagram."
+    },
+    "head_extra": "",
+    "body_extra": ""
+  },
+  "paginas": [
+    {
+      "id": "inicio",
+      "slug": "index",
+      "nombre": "Home",
+      "google": {
+        "titulo": "(al)²cuadrado — Hacemos crecer marcas al cuadrado",
+        "descripcion": "AL² es un estudio creativo con base en Buenos Aires: branding, social media, estrategia digital, desarrollo web y diseño."
+      },
+      "sitemap": {
+        "prioridad": "1.0"
+      },
+      "secciones": [
+        {
+          "id": "hero",
+          "tipo": "hero-home",
+          "fondo": "",
+          "imagen": "assets/img/agenda-hero.png",
+          "imagen_alt": "Agenda de AL² — lo que nosotros hacemos: branding, diseño, fotografía, video, redes sociales y desarrollo web",
+          "titulo": "Hacemos crecer marcas al cuadrado<sup>(2)</sup>"
+        },
+        {
+          "id": "marq1",
+          "tipo": "marquesina",
+          "frase": "branding * social media * Estrategia digital * desarrollo web * diseño *",
+          "repeticiones": 3,
+          "oscura": false
+        },
+        {
+          "id": "somos",
+          "tipo": "somos",
+          "ancla": "somos",
+          "sticker": "assets/img/somos-sticker.png",
+          "sticker_alt": "somos (Agus & Luly)*",
+          "texto": "Somos Agus y Luly, y juntos armamos AL², un estudio creativo con base en Buenos Aires. Hacemos desarrollo web, diseño, fotografía, contenido digital y producción de podcast, siempre con una mirada directa y cercana, pensando cada proyecto desde cero.",
+          "boton": {
+            "texto": "Contactate con Nosotros",
+            "link": "contacto.html"
+          },
+          "imagen": "assets/img/presentacion.png",
+          "imagen_alt": "Agenda de AL² — no somos una agencia más, somos el equipo que entiende tu marca como si fuera nuestra"
+        },
+        {
+          "id": "intencion",
+          "tipo": "intencion",
+          "fotos": [
+            {
+              "src": "assets/img/aura-tropical/aura-tropical-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/alegria-bewell/alegria-bewell-07.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/enimar/enimar-06.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/aura-tropical/aura-tropical-04.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/rosetta-caffe/rosetta-caffe-02.jpg",
+              "alt": ""
+            }
+          ],
+          "asterisco": "assets/img/asterisco.png",
+          "titulo": "assets/img/creamos-intencion.png",
+          "titulo_alt": "Nosotros creamos con intención",
+          "boton": {
+            "texto": "Conoce nuestros servicios",
+            "link": "packs.html"
+          }
+        },
+        {
+          "id": "servicios",
+          "tipo": "servicios",
+          "ancla": "servicios",
+          "imagen": "assets/img/servicios.png",
+          "imagen_alt": "Carpetas de AL²: branding, social media e identidad — somos quienes crean marcas diferentes, con alma y estrategia",
+          "items": [
+            {
+              "texto": "Diseño",
+              "link": "packs.html#branding"
+            },
+            {
+              "texto": "Fotografía & video",
+              "link": "packs.html#fotografia"
+            },
+            {
+              "texto": "Social media",
+              "link": "packs.html#social-media"
+            },
+            {
+              "texto": "Branding",
+              "link": "packs.html#branding"
+            },
+            {
+              "texto": "Desarrollo web",
+              "link": "packs.html#desarrollo-web"
+            }
+          ]
+        },
+        {
+          "id": "marq2",
+          "tipo": "marquesina",
+          "frase": "branding * social media * Estrategia digital * desarrollo web * diseño *",
+          "repeticiones": 3,
+          "oscura": true
+        },
+        {
+          "id": "porfolio",
+          "tipo": "porfolio-destacado",
+          "ancla": "porfolio",
+          "imagen": "assets/img/porfolio-binder.png",
+          "imagen_alt": "Carpeta porfolio de (al)²cuadrado",
+          "titulo": "Destacando nuestra <em>versatilidad y&nbsp;pasión</em> por lo que hacemos",
+          "link_proyectos": {
+            "texto": "( &gt; Ver proyectos )",
+            "link": "porfolio.html"
+          }
+        },
+        {
+          "id": "proceso",
+          "tipo": "proceso",
+          "ancla": "proceso",
+          "titulo": "*❝Así es nuestro proceso de producción❞*",
+          "items": [
+            {
+              "titulo": "Conociendo tu marca",
+              "texto": "<em>Briefs, videollamada, primer contacto…</em><br/>\nNos escribís, te contamos cómo trabajamos y coordinamos una videollamada para conocerte a vos y a tu proyecto. También te vamos a pedir que completes algunos briefs para entender bien qué necesitás."
+            },
+            {
+              "titulo": "Estrategia y concepto",
+              "texto": "<em>Ideas, propósito, concepto…</em><br/>\nPara nosotros no existe una identidad visual sin una identidad conceptual atrás. Primero le damos personalidad a tu marca, después la vestimos de color y forma."
+            },
+            {
+              "titulo": "Identidad visual",
+              "texto": "<em>Diseño, propuestas, creatividad…</em><br/>\nLa parte más divertida: armamos las propuestas de identidad visual. Vas a tener variables de tu logo, vas a ver tu marca aplicada en distintos contextos, y te vamos a explicar por qué diseñamos cada elemento así."
+            },
+            {
+              "titulo": "Diseños complementarios",
+              "texto": "Armamos todo lo complementario que tu proyecto necesite —papelería, piezas para redes, lo que haga falta. Nos adaptamos a vos, no al revés."
+            },
+            {
+              "titulo": "Lista para brillar",
+              "texto": "<em>Consejos finales y archivos…</em><br/>\nCerramos con una videollamada donde te mostramos cómo usar cada archivo y para qué sirve cada cosa. Te dejamos nuestros consejos finales y respondemos todo lo que te haya quedado dando vueltas."
+            }
+          ]
+        },
+        {
+          "id": "contacto",
+          "tipo": "contacto-foto",
+          "ancla": "contacto",
+          "imagen": "assets/img/contactanos.png",
+          "imagen_alt": "Nos inspiran las historias. Cuéntanos todo sobre tu proyecto.",
+          "titulo": "Queremos trabajar contigo y crear marcas con las que soñamos. <em>¡Escríbenos!</em>",
+          "texto": "( Para cualquier otra consulta puedes contactarnos directamente a nuestro email: alcuadrado.st@gmail.com )",
+          "formulario": "contacto-home",
+          "asunto": "Nueva consulta desde alcuadrado — Home"
+        },
+        {
+          "id": "franja",
+          "tipo": "franja",
+          "fotos": [
+            {
+              "src": "assets/img/alegria-bewell/alegria-bewell-03.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/vive-liviano/vive-liviano-06.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/rosetta-caffe/rosetta-caffe-02.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/enimar/enimar-06.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/aura-tropical/aura-tropical-04.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/champion/champion-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/flash-de-vida/flash-de-vida-05.png",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/la-charcuteria/la-charcuteria-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/soyma/soyma-10.png",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/rhesus/rhesus-03.jpg",
+              "alt": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "packs",
+      "slug": "packs",
+      "nombre": "Packs",
+      "google": {
+        "titulo": "Packs — (al)²cuadrado",
+        "descripcion": "Packs de social media, branding, desarrollo web y fotografía & video de AL², estudio creativo con base en Buenos Aires."
+      },
+      "sitemap": {
+        "prioridad": "0.9"
+      },
+      "secciones": [
+        {
+          "id": "hero",
+          "tipo": "hero-flotante",
+          "fotos": [
+            {
+              "src": "assets/img/rosetta-caffe/rosetta-caffe-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/la-charcuteria/la-charcuteria-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/champion/champion-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/enimar/enimar-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/aura-tropical/aura-tropical-01.jpg",
+              "alt": ""
+            }
+          ],
+          "logo": "",
+          "titulo": "Creando marcas diferentes con<br/><em>alma&nbsp; y estrategia</em>",
+          "texto": "En un mundo saturado de marcas, solo unas pocas logran brillar. En el corazón de éstas se encuentra una estrategia clara, una voz poderosa y una identidad visual distintiva.",
+          "boton": {
+            "texto": "¿Trabajamos juntos?",
+            "link": "contacto.html"
+          },
+          "variante": ""
+        },
+        {
+          "id": "social",
+          "tipo": "packs-tarjetas",
+          "ancla": "social-media",
+          "titulo": "<em>Social&nbsp; media</em>",
+          "sticker": "assets/img/especialidad-blanco.png",
+          "sticker_alt": "*Nuestra especialidad",
+          "texto": "Gestionamos tus redes con estrategia y contenido propio, no con posteos al azar. Planificamos, creamos y publicamos pensando en quién es tu audiencia y qué querés lograr, para que cada red sea una extensión coherente de tu marca.",
+          "fuente": "",
+          "grupo": "social-media",
+          "variante": ""
+        },
+        {
+          "id": "cm",
+          "tipo": "packs-tarjetas",
+          "ancla": "community-manager",
+          "titulo": "Planes de <em>Community manager</em>",
+          "sticker": "",
+          "texto": "Respondemos, moderamos y construimos vínculo real con tu comunidad, cuidando cada interacción como si fuera nuestra.",
+          "fuente": "",
+          "grupo": "community-manager",
+          "variante": "cm",
+          "foto_film": "assets/img/cm-film.png",
+          "foto_equipo": "assets/img/cm-team.jpg",
+          "foto_gancho": "assets/img/cm-gancho.png"
+        },
+        {
+          "id": "combinar",
+          "tipo": "combinar",
+          "ancla": "combinar",
+          "antetitulo": "Personalizado<em>AL</em><sup>2</sup>",
+          "titulo": "<span class=\"q-open\">¿</span>Querés <em>combinar</em><br/>ambos servicios&nbsp;<span class=\"q-mark\">?</span>",
+          "texto": "Cuando <strong>social media manager y community manager</strong> se combinan, el resultado no se suma: se potencia. Un plan a medida que <strong>une estrategia de contenido con gestión de comunidad,</strong> armado según lo que tu marca necesite en cada etapa.",
+          "pastilla": "como se arma",
+          "pasos": [
+            {
+              "titulo": "Base (elegís 1):",
+              "items": [
+                "Social Media Manager (Plan Base o Full)",
+                "Community Manager (Plan Base o Full)"
+              ]
+            },
+            {
+              "titulo": "+ Se combina con (elegís 1):",
+              "items": [
+                "El otro servicio, en su versión Base o Full"
+              ]
+            },
+            {
+              "titulo": "+ Ajustes personalizados:",
+              "items": [
+                "Cantidad de redes a gestionar",
+                "Frecuencia de contenido",
+                "Nivel de moderación y tiempos de respuesta",
+                "Reportes (mensual o quincenal)"
+              ]
+            }
+          ],
+          "foto": "assets/img/cm-papers.png",
+          "frase": "Dos servicios, una sola mirada de marca.",
+          "nota": "<em>Nota: al combinar servicios suele aplicarse un descuento del 10-15% sobre la suma de ambos planes por separado, ya que hay tareas y tiempos que se optimizan al gestionarse en conjunto</em>"
+        },
+        {
+          "id": "branding",
+          "tipo": "tarjetas-papel",
+          "ancla": "branding",
+          "film": "assets/img/branding-film.png",
+          "titulo": "<em>Branding</em>",
+          "texto": "Creamos identidades que representan lo que tu marca realmente es: logo, paleta, tipografías y todo lo que la hace reconocible. No armamos algo lindo y listo, construimos una base sólida para que cada pieza futura tenga sentido y coherencia.",
+          "fuente": "",
+          "grupo": "branding",
+          "link_final": {
+            "texto": "( &gt; ¿Preferís un pack cerrado? Mirá los packs de By Luly )",
+            "link": "byluly.html"
+          }
+        },
+        {
+          "id": "web",
+          "tipo": "foto-texto",
+          "ancla": "desarrollo-web",
+          "imagen": "assets/img/desarrollo-web.png",
+          "imagen_alt": "Agenda de AL² — diseñamos y desarrollamos tu página web a tu estrategia",
+          "marco": "",
+          "sticker": "assets/img/especialidad-negro.png",
+          "sticker_alt": "*Nuestra especialidad",
+          "titulo": "Desarrollo web",
+          "parrafos": [
+            {
+              "texto": "Desarrollamos sitios pensados para tu marca y tu usuario, no plantillas genéricas. Cuidamos que la web se vea bien, funcione bien y transmita lo mismo que el resto de tu identidad, desde la estética hasta la experiencia de navegación."
+            }
+          ],
+          "boton": {
+            "texto": "Trabajemos juntos",
+            "link": "contacto.html"
+          },
+          "invertido": false
+        },
+        {
+          "id": "foto",
+          "tipo": "foto-ancha",
+          "ancla": "fotografia",
+          "titulo": "Fotografía &amp; video",
+          "texto": "Producimos contenido fotográfico a medida de cada marca: productos, espacios, equipo o servicios. Buscamos que cada imagen cuente algo, no que solo ilustre, para que tu material visual sea una herramienta real de comunicación.",
+          "boton": {
+            "texto": "¡Lo necesito!",
+            "link": "contacto.html"
+          },
+          "imagen": "assets/img/fotos-videos.jpg",
+          "imagen_alt": "Cámara Canon en blanco y negro"
+        },
+        {
+          "id": "form",
+          "tipo": "formulario",
+          "ancla": "contacto",
+          "titulo": "Queremos trabajar contigo y crear marcas con las que soñamos. <em>¡Escríbenos!</em>",
+          "texto": "( Para cualquier otra consulta puedes contactarnos directamente a nuestro email: alcuadrado.st@gmail.com )",
+          "formulario": "contacto",
+          "asunto": "Nueva consulta desde alcuadrado — Packs",
+          "principal": false,
+          "ancho": 900
+        },
+        {
+          "id": "franja",
+          "tipo": "franja",
+          "fotos": [
+            {
+              "src": "assets/img/alegria-bewell/alegria-bewell-03.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/vive-liviano/vive-liviano-06.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/rosetta-caffe/rosetta-caffe-02.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/enimar/enimar-06.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/aura-tropical/aura-tropical-04.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/champion/champion-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/flash-de-vida/flash-de-vida-05.png",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/la-charcuteria/la-charcuteria-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/soyma/soyma-10.png",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/rhesus/rhesus-03.jpg",
+              "alt": ""
+            }
+          ]
+        }
+      ],
+      "fuentes_sans": "wght@300;400;500;600;700;800"
+    },
+    {
+      "id": "contacto",
+      "slug": "contacto",
+      "nombre": "Hablamos",
+      "google": {
+        "titulo": "Hablamos — (al)²cuadrado",
+        "descripcion": "Nos inspiran las historias. Cuéntanos todo sobre tu proyecto y creemos juntos marcas con las que soñamos."
+      },
+      "sitemap": {
+        "prioridad": "0.8"
+      },
+      "secciones": [
+        {
+          "id": "video",
+          "tipo": "hero-video",
+          "video": "assets/video/contacto.mp4"
+        },
+        {
+          "id": "form",
+          "tipo": "formulario",
+          "ancla": "formulario",
+          "titulo": "Queremos trabajar contigo y crear marcas con las que soñamos. <em>¡Escríbenos!</em>",
+          "texto": "( Para cualquier otra consulta puedes contactarnos directamente a nuestro email: alcuadrado.st@gmail.com )",
+          "formulario": "contacto",
+          "asunto": "Nueva consulta desde alcuadrado — Hablamos",
+          "principal": true,
+          "ancho": 960
+        },
+        {
+          "id": "franja",
+          "tipo": "franja",
+          "fotos": [
+            {
+              "src": "assets/img/alegria-bewell/alegria-bewell-03.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/vive-liviano/vive-liviano-06.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/rosetta-caffe/rosetta-caffe-02.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/enimar/enimar-06.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/aura-tropical/aura-tropical-04.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/champion/champion-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/flash-de-vida/flash-de-vida-05.png",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/la-charcuteria/la-charcuteria-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/soyma/soyma-10.png",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/rhesus/rhesus-03.jpg",
+              "alt": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "porfolio",
+      "slug": "porfolio",
+      "nombre": "Porfolio",
+      "google": {
+        "titulo": "Porfolio — (al)²cuadrado",
+        "descripcion": "Porfolio de AL²: branding, social media, diseño y desarrollo web para marcas con alma y estrategia."
+      },
+      "sitemap": {
+        "prioridad": "0.8"
+      },
+      "secciones": [
+        {
+          "id": "hero",
+          "tipo": "porfolio-hero",
+          "imagen": "assets/img/porfolio-binder.png",
+          "imagen_alt": "Carpeta porfolio de (al)²cuadrado"
+        },
+        {
+          "id": "grilla",
+          "tipo": "porfolio-grilla",
+          "titulo": "Destacando nuestra <em>versatilidad</em><br/><em>y pasión</em> por lo que hacemos",
+          "texto": "Nuestro trabajo multidisciplinario se ve reflejado aquí. Conoce algunos de los proyectos en los que hemos trabajado:",
+          "texto_link": "( > Ver proyectos )"
+        }
+      ]
+    },
+    {
+      "id": "byluly",
+      "slug": "byluly",
+      "nombre": "By Luly",
+      "google": {
+        "titulo": "By Luly — (al)²cuadrado",
+        "descripcion": "By Luly, el estudio de branding y diseño de Luly dentro de AL²: packs de identidad, packaging, redes y web, diseñadora mensual y producciones de foto y video."
+      },
+      "sitemap": {
+        "prioridad": "0.8"
+      },
+      "secciones": [
+        {
+          "id": "hero",
+          "tipo": "hero-flotante",
+          "fotos": [
+            {
+              "src": "assets/img/byluly/mk-greta.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/byluly/branding-voice.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/byluly/mk-eleva.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/byluly/mk-vigno.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/byluly/mk-regalo.jpg",
+              "alt": ""
+            }
+          ],
+          "logo": "assets/img/byluly/logo-byluly.png",
+          "logo_alt": "By Luly",
+          "titulo": "Diseño con intención para <em>marcas con intención</em>",
+          "texto": "By Luly es el estudio de branding y diseño de Luly, la mitad de AL². Identidad visual, packaging, redes y web en packs pensados para cada etapa de tu marca.",
+          "boton": {
+            "texto": "Conocé los packs",
+            "link": "#packs-byluly"
+          },
+          "variante": "byluly"
+        },
+        {
+          "id": "marq",
+          "tipo": "marquesina",
+          "frase": "branding * packaging * social media * web * producciones *",
+          "repeticiones": 3,
+          "oscura": true
+        },
+        {
+          "id": "sobre",
+          "tipo": "foto-texto",
+          "ancla": "sobre-luly",
+          "imagen": "assets/img/byluly/agus-luly.jpg",
+          "imagen_alt": "Agus y Luly, el equipo de AL²",
+          "marco": "polaroid",
+          "epigrafe": "Agus & Luly — AL²",
+          "sticker": "",
+          "titulo": "Hola, soy Luly",
+          "parrafos": [
+            {
+              "texto": "Siempre digo que el diseño llegó a mi vida para mostrarme que las ideas se pueden tocar. Empecé sola, aprendiendo a los golpes: cuánto cobrar, cómo presentar, cómo decir que no. De todo eso nació AL², el estudio que armamos con Agus."
+            },
+            {
+              "texto": "By Luly es mi espacio dentro de AL²: packs de branding cerrados, con tiempos y entregables claros, para que sepas exactamente qué te llevás.",
+              "separado": true
+            }
+          ],
+          "boton": {
+            "texto": "Trabajemos juntos",
+            "link": "#contacto"
+          },
+          "invertido": false
+        },
+        {
+          "id": "razones",
+          "tipo": "razones",
+          "ancla": "por-que-branding",
+          "titulo": "<span class=\"q-open\">¿</span>Por qué tu marca necesita <em>branding</em>&nbsp;<span class=\"q-mark\">?</span>",
+          "items": [
+            {
+              "titulo": "Porque tu marca es más que un logo.",
+              "texto": "Un logo llama la atención, pero una marca es lo que la gente siente cuando te encuentra. Cuando todo va en la misma dirección, te reconocen al toque."
+            },
+            {
+              "titulo": "Porque querés vender, pero a tu manera.",
+              "texto": "Una marca clara genera confianza. Y cuando la gente confía, elige, vuelve y te recomienda. No hace falta gritar más fuerte: hace falta que se entienda quién sos."
+            },
+            {
+              "titulo": "Porque querés que tu marca se quede.",
+              "texto": "No solo por lo que vendés hoy, sino por lo que dejás en la gente con el tiempo. Las marcas honestas son las que se recuerdan."
+            }
+          ]
+        },
+        {
+          "id": "packs",
+          "tipo": "packs-tarjetas",
+          "ancla": "packs-byluly",
+          "titulo": "Packs de <em>branding</em>",
+          "sticker": "",
+          "texto": "Cinco packs cerrados, de lo esencial al universo completo. Todos se pueden personalizar según lo que tu marca necesite.",
+          "fuente": "",
+          "grupo": "byluly",
+          "variante": "bl"
+        },
+        {
+          "id": "incluye",
+          "tipo": "combinar",
+          "ancla": "incluye",
+          "antetitulo": "By Luly × <em>AL</em><sup>2</sup>",
+          "titulo": "Todos los packs <em>incluyen</em>",
+          "texto": "",
+          "pastilla": "la base",
+          "pasos": [
+            {
+              "titulo": "Estrategia + dirección creativa:",
+              "items": [
+                "Brief y estrategia de marca",
+                "Análisis de competencia y propuesta de valor",
+                "Visión, propósito, personalidad y tono de voz",
+                "Público objetivo y 2 moodboards"
+              ]
+            },
+            {
+              "titulo": "Identidad de marca:",
+              "items": [
+                "Tipografías y paleta de colores",
+                "Iconografía, stickers e ilustraciones",
+                "Patrón de marca y texturas",
+                "Slogan y representaciones de marca"
+              ]
+            },
+            {
+              "titulo": "Entrega:",
+              "items": [
+                "Manual de marca",
+                "Archivos en png, jpg, pdf y svg",
+                "Regalo: 6 destacadas para Instagram"
+              ]
+            }
+          ],
+          "foto": "assets/img/cm-papers.png",
+          "frase": "Marcas que se ven como son.",
+          "nota": ""
+        },
+        {
+          "id": "semanas",
+          "tipo": "proceso",
+          "ancla": "semanas",
+          "titulo": "*❝Así trabajamos, semana a semana❞*",
+          "items": [
+            {
+              "titulo": "Semana 1 — Conocernos",
+              "texto": "<em>Llamada de presentación…</em><br/>\nPreparamos el Drive, te pasamos términos, calendario y el brief. Investigamos el mercado, analizamos tu marca y te presentamos los 2 moodboards."
+            },
+            {
+              "titulo": "Semana 2 — Primeras pruebas",
+              "texto": "Diseñamos la identidad de marca completa (y la web, si elegiste The Space) y te la presentamos en una llamada."
+            },
+            {
+              "titulo": "Semana 3 — Correcciones",
+              "texto": "Hacemos una ronda de cambios y empezamos a preparar los archivos finales y el manual de marca."
+            },
+            {
+              "titulo": "Semana 4 — Entrega final",
+              "texto": "Te entregamos todo listo para usar: manual, archivos y, según el pack, packaging con planos guía, plantillas para redes o tu página web. En The Universe, la entrega se extiende a la semana 5."
+            }
+          ]
+        },
+        {
+          "id": "disenadora",
+          "tipo": "foto-texto",
+          "ancla": "disenadora",
+          "imagen": "assets/img/byluly/redes-prod-laptop.png",
+          "imagen_alt": "Laptop con un café al lado",
+          "marco": "",
+          "sticker": "",
+          "titulo": "Contratá a tu diseñadora",
+          "parrafos": [
+            {
+              "texto": "¿Ya tenés community manager pero te falta diseño? Sumá a By Luly a tu equipo: diseño de contenido y edición de video en planes mensuales pensados para tu marca."
+            }
+          ],
+          "boton": {
+            "texto": "Trabajemos juntos",
+            "link": "#contacto",
+            "pack": "By Luly — Contratá a tu diseñadora"
+          },
+          "invertido": false
+        },
+        {
+          "id": "producciones",
+          "tipo": "foto-texto",
+          "ancla": "producciones",
+          "estilo": {
+            "clase": "bl-prod"
+          },
+          "imagen": "assets/img/byluly/redes-prod-camera.png",
+          "imagen_alt": "Cámara de fotos réflex",
+          "marco": "",
+          "sticker": "",
+          "titulo": "Producciones",
+          "parrafos": [
+            {
+              "texto": "Contenido que hace que tu marca se vea. Producciones de fotos y videos pensadas para potenciar tu identidad y llevar tu presencia en redes al próximo nivel."
+            },
+            {
+              "texto": "<em>Disponible para negocios de Buenos Aires y CABA.</em>",
+              "separado": true
+            }
+          ],
+          "boton": {
+            "texto": "¡Lo necesito!",
+            "link": "#contacto",
+            "pack": "By Luly — Producciones"
+          },
+          "invertido": true
+        },
+        {
+          "id": "pagos",
+          "tipo": "tarjetas-papel",
+          "ancla": "pagos",
+          "film": "",
+          "titulo": "Medios de <em>pago</em>",
+          "texto": "",
+          "fuente": "propias",
+          "tarjetas": [
+            {
+              "nombre": "Packs de <em>branding</em>",
+              "descripcion": "Se trabaja en 2 pagos: el primero para pactar el comienzo del proyecto y el segundo con la entrega de todos los archivos terminados.",
+              "incluye": [
+                "Mercado Pago",
+                "Western Union"
+              ]
+            },
+            {
+              "nombre": "Planes <em>mensuales</em>",
+              "descripcion": "Diseñadora mensual y social media se abonan por adelantado, antes de comenzar cada período de trabajo.",
+              "incluye": [
+                "Transferencia bancaria",
+                "Mercado Pago",
+                "Western Union"
+              ]
+            }
+          ],
+          "link_final": {
+            "texto": "",
+            "link": ""
+          }
+        },
+        {
+          "id": "form",
+          "tipo": "formulario",
+          "ancla": "contacto",
+          "titulo": "Queremos trabajar contigo y crear marcas con las que soñamos. <em>¡Escríbenos!</em>",
+          "texto": "( Para cualquier otra consulta puedes contactarnos directamente a nuestro email: alcuadrado.st@gmail.com )",
+          "formulario": "byluly",
+          "asunto": "Nueva consulta desde alcuadrado — By Luly",
+          "principal": false,
+          "ancho": 900
+        },
+        {
+          "id": "franja",
+          "tipo": "franja",
+          "fotos": [
+            {
+              "src": "assets/img/alegria-bewell/alegria-bewell-03.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/vive-liviano/vive-liviano-06.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/rosetta-caffe/rosetta-caffe-02.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/enimar/enimar-06.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/aura-tropical/aura-tropical-04.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/champion/champion-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/flash-de-vida/flash-de-vida-05.png",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/la-charcuteria/la-charcuteria-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/soyma/soyma-10.png",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/rhesus/rhesus-03.jpg",
+              "alt": ""
+            }
+          ]
+        }
+      ],
+      "fuentes_sans": "wght@300;400;500;600;700;800"
+    },
+    {
+      "id": "marca",
+      "slug": "marca",
+      "nombre": "Página de cada marca",
+      "coleccion": "marcas",
+      "url": "marca-{slug}",
+      "menu_activo": "porfolio.html",
+      "google": {
+        "titulo": "{nombre} — (al)²cuadrado",
+        "descripcion": "{descripcion}"
+      },
+      "sitemap": {
+        "prioridad": "0.6"
+      },
+      "secciones": [
+        {
+          "id": "detalle",
+          "tipo": "marca",
+          "boton": {
+            "texto": "&lt; Volver al porfolio",
+            "link": "porfolio.html"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p404",
+      "slug": "404",
+      "nombre": "Página no encontrada (404)",
+      "google": {
+        "titulo": "Página no encontrada — (al)²cuadrado",
+        "descripcion": "",
+        "noindex": true
+      },
+      "secciones": [
+        {
+          "id": "hero",
+          "tipo": "hero-flotante",
+          "fotos": [
+            {
+              "src": "assets/img/rosetta-caffe/rosetta-caffe-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/la-charcuteria/la-charcuteria-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/champion/champion-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/enimar/enimar-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/aura-tropical/aura-tropical-01.jpg",
+              "alt": ""
+            }
+          ],
+          "logo": "",
+          "titulo": "Ups, esta página <em>no existe</em>",
+          "texto": "Puede que la dirección haya cambiado. Te dejamos el camino de vuelta.",
+          "boton": {
+            "texto": "Ir al inicio",
+            "link": "index.html"
+          },
+          "variante": ""
+        },
+        {
+          "id": "franja",
+          "tipo": "franja",
+          "fotos": [
+            {
+              "src": "assets/img/alegria-bewell/alegria-bewell-03.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/vive-liviano/vive-liviano-06.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/rosetta-caffe/rosetta-caffe-02.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/enimar/enimar-06.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/aura-tropical/aura-tropical-04.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/champion/champion-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/flash-de-vida/flash-de-vida-05.png",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/la-charcuteria/la-charcuteria-01.jpg",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/soyma/soyma-10.png",
+              "alt": ""
+            },
+            {
+              "src": "assets/img/rhesus/rhesus-03.jpg",
+              "alt": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

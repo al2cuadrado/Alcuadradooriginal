@@ -2,15 +2,22 @@
 (function () {
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const isTouch = window.matchMedia('(hover: none), (pointer: coarse)').matches;
+  // animaciones apagadas desde el panel (Diseño > Animaciones): <body data-sin="cursor tarjetas">
+  const apagadas = new Set((document.body.dataset.sin || '').split(/\s+/).filter(Boolean));
+  const anim = (k) => !reduceMotion && !apagadas.has(k);
+  // dentro del editor del panel no se navega ni se anima la salida
+  const enEditor = document.body.hasAttribute('data-editor');
+  // secciones con "Animación de entrada: ninguna"
+  const sinEntrada = (el) => !!el.closest('.anim-ninguna');
 
   /* ── Entrada de página ── */
   document.body.classList.add('page-in');
 
   /* ── Salida suave al navegar ── */
-  if (!reduceMotion) {
+  if (anim('telon') && !enEditor) {
     document.querySelectorAll('a[href]').forEach((a) => {
       const href = a.getAttribute('href');
-      if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto')) return;
+      if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto') || href.startsWith('tel')) return;
       a.addEventListener('click', (e) => {
         if (e.metaKey || e.ctrlKey || a.target === '_blank') return;
         e.preventDefault();
@@ -28,7 +35,7 @@
   const header = document.querySelector('.site-header');
   const progress = document.createElement('div');
   progress.className = 'scroll-progress';
-  header.appendChild(progress);
+  if (anim('progreso') || reduceMotion) header.appendChild(progress);
   let lastY = window.scrollY;
   const onScrollHeader = () => {
     const y = window.scrollY;
@@ -36,7 +43,7 @@
     const max = document.documentElement.scrollHeight - window.innerHeight;
     progress.style.setProperty('--p', max > 0 ? Math.min(y / max, 1) : 0);
     // se esconde al bajar y vuelve al subir
-    if (!reduceMotion && Math.abs(y - lastY) > 6) {
+    if (anim('header') && Math.abs(y - lastY) > 6) {
       const hide = y > lastY && y > 400 && !header.classList.contains('nav-open');
       header.classList.toggle('hide', hide);
       lastY = y;
@@ -57,6 +64,13 @@
       a.addEventListener('click', () => header.classList.remove('nav-open'));
     });
   }
+  // desplegables del menú
+  document.querySelectorAll('.nav-drop-btn').forEach((b) => {
+    b.addEventListener('click', () => {
+      const abierto = b.parentElement.classList.toggle('open');
+      b.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+    });
+  });
 
   /* ── Split de titulares en palabras animadas ── */
   // Recorre los nodos de texto para no romper <em>, <sup> ni imágenes internas.
@@ -85,11 +99,13 @@
     walk(el);
     el.classList.add('split-ready');
   };
-  document.querySelectorAll('[data-split]').forEach(splitWords);
-  if (!reduceMotion) {
+  if (anim('titulos')) {
+    document.querySelectorAll('[data-split]').forEach((el) => { if (!sinEntrada(el)) splitWords(el); });
     document.querySelectorAll(
       '.hero-packs h1, .porfolio-head h1, .marca-head h1, .porfolio-copy h2, .pack-title, .combinar-title, .form-title, .paper-card h3, .clipboard h3'
-    ).forEach((el) => { if (!el.classList.contains('split-ready')) splitWords(el); });
+    ).forEach((el) => { if (!el.classList.contains('split-ready') && !sinEntrada(el)) splitWords(el); });
+  } else if (reduceMotion) {
+    document.querySelectorAll('[data-split]').forEach(splitWords);
   }
 
   /* ── Reveal on scroll con stagger ── */
@@ -102,24 +118,31 @@
     });
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
 
-  if (!reduceMotion) {
+  if (anim('cortinas')) {
     // imágenes que se descubren con cortina
     document.querySelectorAll(
       '.work-media img, .contact-img img, .somos-grid > .reveal > img, .servicios-grid > .reveal > img, .porfolio-grid > .reveal > img, .web-img > img:first-child, .hero-porfolio img'
     ).forEach((img) => {
+      if (sinEntrada(img)) return;
       img.classList.add('clip-reveal');
       // el observer ignora lo que está recortado, así que se observa al contenedor
       const box = img.parentElement;
       (box._clipKids = box._clipKids || []).push(img);
       io.observe(box);
     });
+  }
+  if (anim('listas')) {
     // listas que entran ítem por ítem
     document.querySelectorAll('.clipboard ul, .paper-card ul, .combinar-step ul').forEach((ul) => {
+      if (sinEntrada(ul)) return;
       ul.classList.add('stagger-li');
       ul.querySelectorAll('li').forEach((li, i) => li.style.setProperty('--i', i));
     });
+  }
+  if (anim('lineas')) {
     // líneas que se dibujan
     document.querySelectorAll('.servicios-list li a, .acordeon details').forEach((el, i, all) => {
+      if (sinEntrada(el)) return;
       el.classList.add('draw-line');
       el.style.setProperty('--i', i);
     });
@@ -129,6 +152,7 @@
 
   // stagger automático dentro de grillas
   document.querySelectorAll('.packs-cards, .branding-cards, .work-grid, .servicios-list, .form-grid, .marca-gallery').forEach((grid) => {
+    if (sinEntrada(grid)) return;
     Array.from(grid.children).forEach((child, i) => {
       child.classList.add('reveal');
       child.style.transitionDelay = `${Math.min(i * 0.08, 0.5)}s`;
@@ -155,7 +179,7 @@
     });
     if (heroBg) heroBg.style.transform = `translateY(${window.scrollY * 0.25}px) scale(1.08)`;
   };
-  if (!reduceMotion && !isTouch) {
+  if (anim('parallax') && !isTouch) {
     window.addEventListener('scroll', () => {
       if (!ticking) { requestAnimationFrame(parallax); ticking = true; }
     }, { passive: true });
@@ -163,7 +187,7 @@
   }
 
   /* ── Marquesinas que aceleran (y se invierten) con el scroll ── */
-  if (!reduceMotion) {
+  if (anim('marquesinas_scroll') && anim('marquesinas')) {
     const tracks = Array.from(document.querySelectorAll('.marquee-track, .strip-track'))
       .map((t) => t.getAnimations()[0]).filter(Boolean);
     if (tracks.length) {
@@ -187,7 +211,7 @@
 
   /* ── Hero del home que sigue al mouse ── */
   const heroHome = document.querySelector('.hero-home');
-  if (heroHome && !isTouch && !reduceMotion) {
+  if (heroHome && !isTouch && anim('hero')) {
     const agenda = heroHome.querySelector('.hero-home-agenda');
     const title = heroHome.querySelector('h1');
     let tx = 0, ty = 0, cx = 0, cy = 0, raf = 0;
@@ -211,7 +235,7 @@
   }
 
   /* ── Tarjetas con inclinación 3D ── */
-  if (!isTouch && !reduceMotion) {
+  if (!isTouch && anim('tarjetas')) {
     document.querySelectorAll('.clipboard, .paper-card').forEach((card) => {
       card.classList.add('tilt');
       card.addEventListener('mousemove', (e) => {
@@ -231,7 +255,7 @@
   }
 
   /* ── Cursor personalizado (solo desktop) ── */
-  if (!isTouch && !reduceMotion) {
+  if (!isTouch && anim('cursor')) {
     const dot = document.createElement('div');
     dot.id = 'cursor-dot';
     const ring = document.createElement('div');
@@ -253,7 +277,7 @@
   }
 
   /* ── Botones magnéticos ── */
-  if (!isTouch && !reduceMotion) {
+  if (!isTouch && anim('magneticos')) {
     document.querySelectorAll('.btn, .pill, .nav-wsp').forEach((btn) => {
       btn.addEventListener('mousemove', (e) => {
         const r = btn.getBoundingClientRect();
@@ -290,55 +314,142 @@
     });
   });
 
-  /* ── Modal de gracias ── */
-  const modal = document.createElement('div');
-  modal.className = 'al-modal';
-  modal.setAttribute('role', 'dialog');
-  modal.setAttribute('aria-modal', 'true');
-  modal.innerHTML =
-    '<div class="al-modal-card">' +
-    '<span class="al-modal-logo"><b>(al)</b><sup>2</sup><span>cuadrado</span></span>' +
-    '<h3>¡Gracias por escribirnos!</h3>' +
-    '<p>Recibimos tu mensaje y te contactaremos muy pronto. Mientras tanto, podés seguirnos en <a href="https://www.instagram.com/studio.al2/" target="_blank" rel="noopener">Instagram</a> para ver lo que estamos creando.</p>' +
-    '<button class="btn" type="button">¡Genial!</button>' +
-    '</div>';
-  document.body.appendChild(modal);
+  /* ── Modal de gracias (el texto se edita en el panel: Datos generales) ── */
+  let modal = document.getElementById('al-gracias');
+  if (!modal) {
+    modal = document.createElement('div');
+    modal.className = 'al-modal';
+    modal.setAttribute('role', 'dialog');
+    modal.setAttribute('aria-modal', 'true');
+    modal.innerHTML =
+      '<div class="al-modal-card">' +
+      '<span class="al-modal-logo"><b>(al)</b><sup>2</sup><span>cuadrado</span></span>' +
+      '<h3>¡Gracias por escribirnos!</h3>' +
+      '<p>Recibimos tu mensaje y te contactaremos muy pronto.</p>' +
+      '<button class="btn" type="button">¡Genial!</button>' +
+      '</div>';
+    document.body.appendChild(modal);
+  }
   const closeModal = () => modal.classList.remove('open');
   modal.querySelector('button').addEventListener('click', closeModal);
   modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeModal(); cerrarPopup(); } });
 
-  /* ── Formulario Web3Forms ── */
+  /* ── Los botones de un pack preseleccionan el servicio en el formulario ── */
+  document.querySelectorAll('[data-pack]').forEach((a) => {
+    a.addEventListener('click', () => {
+      const sel = document.querySelector('#contacto select[name="servicio"]') || document.querySelector('form.al-form select[name="servicio"]');
+      if (sel) sel.value = a.dataset.pack;
+    });
+  });
+
+  /* ── Formularios: llegan al mail y quedan guardados en el panel ── */
+  // Se mandan a /api/formulario (Cloudflare). Si eso todavía no está configurado,
+  // se mandan como antes por Web3Forms, así nunca se pierde una consulta.
+  const web3forms = async (data) => {
+    if (!data.access_key) return false;
+    const res = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify(data),
+    });
+    const json = await res.json().catch(() => ({}));
+    return !!json.success;
+  };
   document.querySelectorAll('form.al-form').forEach((form) => {
     form.addEventListener('submit', async (ev) => {
       ev.preventDefault();
+      if (enEditor) return;
       const btn = form.querySelector('button[type="submit"]');
       const ok = form.querySelector('.form-ok');
+      const errorTxt = form.dataset.error || 'Hubo un problema al enviar. Escribinos por mail o WhatsApp.';
+      const faltan = Array.from(form.querySelectorAll('[required]')).filter((c) => !String(c.value || '').trim());
+      if (faltan.length || !form.checkValidity()) {
+        (faltan[0] || form.querySelector(':invalid'))?.focus();
+        ok.textContent = 'Completá los campos marcados con * para poder enviar.';
+        ok.classList.add('show');
+        return;
+      }
       const original = btn.textContent;
       btn.textContent = 'ENVIANDO…';
       btn.disabled = true;
+      let enviado = false;
       try {
         const data = Object.fromEntries(new FormData(form).entries());
-        const res = await fetch('https://api.web3forms.com/submit', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify(data),
-        });
-        const json = await res.json();
-        if (json.success) {
-          form.reset();
-          ok.classList.remove('show');
-          modal.classList.add('open');
-        } else {
-          ok.textContent = 'Hubo un problema al enviar. Escribinos a alcuadrado.st@gmail.com';
-          ok.classList.add('show');
-        }
-      } catch {
-        ok.textContent = 'Hubo un problema al enviar. Escribinos a alcuadrado.st@gmail.com';
+        data._formulario = form.dataset.form || '';
+        data._pagina = location.pathname;
+        let respaldo = true;
+        try {
+          const res = await fetch('/api/formulario', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify(data),
+          });
+          const json = await res.json().catch(() => ({}));
+          if (res.ok && json.ok) {
+            enviado = true;
+            respaldo = !!json.respaldo; // guardado, pero todavía sin mail configurado
+          } else if (res.status === 400 || res.status === 429) {
+            respaldo = false;
+            if (json.error) ok.textContent = json.error;
+          }
+        } catch (e) { /* sin servidor: va por Web3Forms */ }
+        if (respaldo) enviado = (await web3forms(data)) || enviado;
+      } catch (e) { enviado = false; }
+      if (enviado) {
+        form.reset();
+        ok.classList.remove('show');
+        modal.classList.add('open');
+        if (window.turnstile) try { window.turnstile.reset(); } catch (e) { /* nada */ }
+      } else {
+        if (!ok.textContent || ok.textContent.startsWith('Completá')) ok.textContent = errorTxt;
         ok.classList.add('show');
       }
       btn.textContent = original;
       btn.disabled = false;
     });
   });
+
+  /* ── Números que suben solos ── */
+  const ioNum = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (!e.isIntersecting) return;
+      ioNum.unobserve(e.target);
+      const fin = Number(e.target.dataset.count) || 0;
+      if (reduceMotion) { e.target.textContent = fin; return; }
+      const t0 = performance.now();
+      const paso = (t) => {
+        const k = Math.min(1, (t - t0) / 1400);
+        e.target.textContent = Math.round(fin * (1 - Math.pow(1 - k, 3)));
+        if (k < 1) requestAnimationFrame(paso);
+      };
+      requestAnimationFrame(paso);
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('[data-count]').forEach((n) => { n.textContent = '0'; ioNum.observe(n); });
+
+  /* ── Aviso de arriba y popup de promociones ── */
+  const guardado = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const guardar = (k) => { try { localStorage.setItem(k, '1'); } catch (e) { /* nada */ } };
+  const aviso = document.querySelector('.al-aviso');
+  if (aviso) {
+    const k = 'al2-aviso-' + aviso.dataset.aviso;
+    if (guardado(k) && !enEditor) aviso.remove();
+    aviso.querySelector('.al-aviso-x')?.addEventListener('click', () => { aviso.remove(); guardar(k); });
+  }
+  const popup = document.querySelector('.al-popup');
+  function cerrarPopup() {
+    if (!popup) return;
+    popup.classList.remove('open');
+    if (!popup.dataset.siempre) guardar('al2-popup-' + popup.dataset.popup);
+  }
+  if (popup) {
+    popup.querySelector('.al-popup-x')?.addEventListener('click', cerrarPopup);
+    popup.addEventListener('click', (e) => { if (e.target === popup) cerrarPopup(); });
+    popup.querySelector('.btn')?.addEventListener('click', cerrarPopup);
+    if (enEditor) popup.classList.add('open');
+    else if (popup.dataset.siempre || !guardado('al2-popup-' + popup.dataset.popup)) {
+      setTimeout(() => popup.classList.add('open'), (Number(popup.dataset.retraso) || 0) * 1000);
+    }
+  }
 })();

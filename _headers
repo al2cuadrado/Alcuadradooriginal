@@ -1,0 +1,15 @@
+/admin/*
+  X-Robots-Tag: noindex, nofollow
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: same-origin
+  Cache-Control: no-cache
+
+/lib/*
+  Cache-Control: no-cache
+
+/content/*
+  Cache-Control: no-cache
+  X-Robots-Tag: noindex
+
+/*
+  X-Content-Type-Options: nosniff
