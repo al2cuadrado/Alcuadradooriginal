@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Panel · (al)²cuadrado</title>
+<link rel="icon" href="/assets/img/favicon-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+
+<!-- ingreso -->
+<main class="login" id="login" hidden>
+  <form class="login__caja" id="loginForm" autocomplete="on">
+    <p class="login__logo"><b>(al)</b><sup>2</sup><span>cuadrado</span></p>
+    <h1>Panel de tu web</h1>
+    <p class="login__sub">Cambiá todo lo de la web sin tocar código.</p>
+    <p class="login__aviso" id="loginAviso" hidden></p>
+    <label class="campo"><span class="campo__etiqueta">Usuario</span><input class="campo__input" type="text" id="loginUsuario" autocomplete="username" autocapitalize="none" required></label>
+    <label class="campo"><span class="campo__etiqueta">Contraseña</span><input class="campo__input" type="password" id="loginClave" autocomplete="current-password" required></label>
+    <button type="submit" class="boton boton--primario boton--ancho" id="loginBtn">Entrar</button>
+    <p class="login__error" id="loginError" role="alert"></p>
+  </form>
+</main>
+
+<!-- panel -->
+<div class="app" id="app" hidden>
+  <header class="barra">
+    <a class="barra__marca" href="#paginas"><b>(al)</b><sup>2</sup> <span>panel</span></a>
+    <div class="barra__centro">
+      <button class="icono" id="deshacer" title="Deshacer (Ctrl/Cmd + Z)" disabled>↶</button>
+      <button class="icono" id="rehacer" title="Rehacer (Ctrl/Cmd + Shift + Z)" disabled>↷</button>
+      <div class="dispositivos" role="group" aria-label="Ver como">
+        <button data-disp="compu" class="activo" title="Compu">🖥</button>
+        <button data-disp="tablet" title="Tablet">⬚</button>
+        <button data-disp="celu" title="Celular">📱</button>
+      </div>
+      <span class="vista-url" id="vistaUrl"></span>
+      <button class="icono" id="vistaAbrir" title="Abrir la página publicada en otra pestaña">↗</button>
+    </div>
+    <div class="barra__der">
+      <span class="estado" id="estado"></span>
+      <button class="boton boton--suave boton--chico" id="btnDescartar" hidden title="Volver a lo publicado">Descartar</button>
+      <button class="boton boton--suave" id="btnBorrador" disabled title="Guarda sin publicar (Ctrl/Cmd + S)">Guardar borrador</button>
+      <button class="boton boton--primario" id="btnPublicar" disabled>Publicar</button>
+      <div class="usuario">
+        <button class="usuario__btn" id="usuarioBtn"><span id="usuarioNombre"></span><small id="usuarioRol"></small></button>
+        <div class="usuario__menu" id="usuarioMenu" hidden>
+          <a href="/" target="_blank" rel="noopener">Ver la web ↗</a>
+          <button id="btnMiClave" type="button">Cambiar mi contraseña</button>
+          <button id="btnSalir" type="button">Salir</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="bandas" id="bandas"></div>
+  <nav class="riel" id="riel" aria-label="Secciones del panel"></nav>
+  <aside class="lateral" id="lateral"></aside>
+  <main class="principal" id="principal"></main>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script type="module" src="panel.js"></script>
+</body>
+</html>

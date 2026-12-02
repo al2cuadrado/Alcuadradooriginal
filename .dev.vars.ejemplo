@@ -1,0 +1,13 @@
+# Copiá este archivo como .dev.vars para probar el panel en tu compu (wrangler pages dev).
+# NUNCA subas .dev.vars al repo (está en .gitignore).
+GITHUB_TOKEN=
+SESSION_SECRET=
+SUPERADMIN_PASSWORD_HASH=
+SUPERADMIN_NOMBRE=Agus
+# opcionales
+RESEND_API_KEY=
+RESEND_FROM=
+TURNSTILE_SECRET=
+# para probar contra otro repo o un GitHub de prueba
+# GITHUB_REPO=al2cuadrado/Alcuadradooriginal
+# GITHUB_API=http://127.0.0.1:4401
